@@ -6,6 +6,16 @@ The format is based on [Keep a Changelog], and this project adheres to [Semantic
 
 ## [Unreleased]
 
+### Removed
+
+- Dropped Python 3.10 support. Python 3.11 is now the minimum.
+
+### Fixed
+
+- Fixed parsing of environment variables from `.environment` during activation.
+- Fixed `avenv` on Windows to use the activation script in `Scripts`.
+- Fixed `mkvenv --project NUL` on Windows so it skips writing a project path.
+
 ## [3.3.0] - 2025-10-17
 
 ### Changed
